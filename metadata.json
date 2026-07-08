@@ -1,0 +1,6 @@
+{
+  "name": "Personal Portfolio",
+  "description": "A full-stack personal portfolio website showcasing projects, experience, and skills with an Express backend and a PostgreSQL database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
